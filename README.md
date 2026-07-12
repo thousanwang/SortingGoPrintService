@@ -1,2 +1,25 @@
-# SortingGoPrintService
-Official release repository for SortingGo Print Service. A free local label printing platform for Windows supporting TSPL, ZPL and REST API integration.
+# SortingGo Print Service
+
+Free Local Label Printing Platform for Windows.
+
+## Download
+
+Please download the latest installer from:
+
+➡ Releases
+
+https://github.com/thousanwang/SortingGoPrintService/releases/latest
+
+## Features
+
+- Windows Service
+- Label Designer
+- TSPL
+- ZPL II
+- REST API
+- Print History
+- Reprint
+
+Official Website
+
+https://thousanwang.github.io/sortinggo-site/
